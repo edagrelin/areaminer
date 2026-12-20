@@ -15,7 +15,8 @@ jobs:
         with:
           gradle-version: 9.8.0
       - run: gradle build
+        working-directory: areaminer-fabric-26.4/areaminer264
       - uses: actions/upload-artifact@v4
         with:
           name: areaminer-jar
-          path: build/libs/areaminer-1.0.0.jar
+          path: areaminer-fabric-26.4/areaminer264/build/libs/areaminer-1.0.0.jar
